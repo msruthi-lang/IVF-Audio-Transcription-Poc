@@ -1,0 +1,296 @@
+Doctor: Hello , Mrs. Singh . When did you start your periods ? Patient at 15 . Doctor , when was your last period ? Patient ? May 26th , 2025 . Doctor , are your periods regular ?
+
+Patient: Irregularly irregular .
+
+Doctor: Any pain during your periods ?
+
+Patient: Moderate pain .
+
+Doctor: Any medication to bring on your period .
+
+Patient: Yes . I used augmenting 625mg .
+
+Doctor: How long is your cycle patient ? 26 days .
+
+Doctor: How many days do you bleed ?
+
+Patient: Four days . Doctor , how is your flow ?
+
+Patient: Normal .
+
+Doctor: Any bowel changes ?
+
+Patient: Always .
+
+Doctor: Any intern . Menstrual bleeding . Patient present . Doctor , are you and your husband related by blood ?
+
+Patient: Yes , doctor . Any amenorrhea ?
+
+Patient: Present .
+
+Doctor: Hello , miss . Bailey . When did you start your periods ? Patient at nine . Doctor , when was your last period ? Patient July 9th , 2025 . Doctor , are your periods regular ?
+
+Patient: Regularly irregular .
+
+Doctor: Any pain during your periods ?
+
+Patient: Absent . Pain .
+
+Doctor: Any medication to bring on your period .
+
+Patient: No .
+
+Doctor: How long is your cycle ? Patient 45 days .
+
+Doctor: How many days do you bleed ? patient . Five days .
+
+Doctor: How is your fellow patient ? Heavy .
+
+Doctor: Any bowel changes ?
+
+Patient: No .
+
+Doctor: Any internal menstrual bleeding .
+
+Patient: Present . Doctor , are you and your husband related by blood ?
+
+Patient: Yes , doctor . Any amenorrhea ?
+
+Patient: Absent .
+
+Doctor: Hello , miss . Gupta . When did you start your periods ? Patient at ten . Doctor , when was your last period ?
+
+Patient: June 26th , 2025 . Doctor , are your periods regular ?
+
+Patient: Irregularly irregular .
+
+Doctor: Any pain during your periods ?
+
+Patient: Severe pain .
+
+Doctor: Any medication to bring on your period .
+
+Patient: No . Doctor , how long is your cycle ? Patient 42 days .
+
+Doctor: How many days do you bleed ? Patient five days . Doctor , how is your flow ? Patient heavy .
+
+Doctor: Any bowel changes ? Patient in the past .
+
+Doctor: Any internal menstrual bleeding .
+
+Patient: Present . Doctor , are you and your husband related by blood ?
+
+Patient: No .
+
+Doctor: Any amenorrhea ?
+
+Patient: Absent .
+
+Doctor: Hello , miss . Jane . When did you start your periods ? Patient at nine . Doctor , when was your last period ?
+
+Patient: June 29th , 2025 . Five . Doctor , are your periods regular ?
+
+Patient: Regularly irregular .
+
+Doctor: Any pain during your periods ?
+
+Patient: Mild pain .
+
+Doctor: Any medication to bring on your period .
+
+Patient: Yes . I used azithromycin one G . Doctor , how long is your cycle ? Patient 41 days . Doctor , how many days do you bleed ? Patient eight days . Doctor , how is your flow ?
+
+Patient: Normal .
+
+Doctor: Any bowel changes ?
+
+Patient: In the past .
+
+Doctor: Any internal menstrual bleeding . Patient absent . Doctor , are you and your husband related by blood ?
+
+Patient: Yes , doctor . Any amenorrhea ?
+
+Patient: Absent . Hello Mrs. Varma . When did you start your periods ? Patient at nine . Doctor , when was your last period ? Patient ? July 9th , 2025 . Doctor , are your periods regular ?
+
+Patient: Regularly irregular .
+
+Doctor: Any pain during your periods ?
+
+Patient: Mild pain .
+
+Doctor: Any medication to bring on your period .
+
+Patient: Yes . I used intra lipid infusion . Doctor , how long is your cycle ?
+
+Patient: 27 days .
+
+Doctor: How many days do you bleed ?
+
+Patient: Three days .
+
+Doctor: How is your flow ?
+
+Patient: Moderate .
+
+Doctor: Any bowel changes ?
+
+Patient: No .
+
+Doctor: Any internal menstrual bleeding . Patient present . Doctor , are you and your husband related by blood ?
+
+Patient: No .
+
+Doctor: Any amenorrhea ?
+
+Patient: Absent .
+
+Doctor: Hello , Mrs. Khan . When did you start your periods ? Patient at 17 , doctor . When was your last period ? Patient ? July 17th , 2025 .
+
+Doctor: Are your periods regular ?
+
+Patient: Irregularly irregular .
+
+Doctor: Any pain during your periods ?
+
+Patient: Severe pain .
+
+Doctor: Any medication to bring on your period .
+
+Patient: Yes , I used bim Fola 300 .
+
+Doctor: How long is your cycle patient 31 days .
+
+Doctor: How many days do you bleed ? Patient ? Nine days . Doctor , how is your flow ?
+
+Patient: Normal .
+
+Doctor: Any bowel changes ?
+
+Patient: Always .
+
+Doctor: Any intern . Menstrual bleeding .
+
+Patient: Present . Doctor , are you and your husband related by blood ?
+
+Patient: No .
+
+Doctor: Any amenorrhea ?
+
+Patient: Present type . Primary doctor . Hello ? Miss Agarwal , when did you start your periods ? Patient at 16 .
+
+Doctor: When was your last period ?
+
+Patient: July 20th , 2025 .
+
+Doctor: Are your periods regular patient ? Regular doctor . Any pain during your periods ?
+
+Patient: Moderate pain .
+
+Doctor: Any medication to bring on your period ? Patient ? Yes . I used bim Fola 225 . Doctor , how long is your cycle ? Patient 28 days .
+
+Doctor: How many days do you bleed ? Patient five days . Doctor , how is your flow ?
+
+Patient: Moderate .
+
+Doctor: Any bowel changes ?
+
+Patient: No .
+
+Doctor: Any internal menstrual bleeding .
+
+Patient: Present . Doctor , are you and your husband related by blood ?
+
+Patient: No .
+
+Doctor: Any amenorrhea ?
+
+Patient: Present .
+
+Doctor: Hello ? Mrs. Agarwal . When did you start your periods ? Patient at 17 .
+
+Doctor: When was your last period patient ? July 11th , 2025 . Doctor , are your periods regular ?
+
+Patient: Regularly irregular .
+
+Doctor: Any pain during your periods ?
+
+Patient: Moderate . Pain .
+
+Doctor: Any medication to bring on your period .
+
+Patient: No .
+
+Doctor: How long is your cycle ? Patient 35 days .
+
+Doctor: How many days do you bleed ? Patient eight days . Doctor , how is your flow ?
+
+Patient: Normal .
+
+Doctor: Any bowel changes ?
+
+Patient: Sometimes .
+
+Doctor: Any internal menstrual bleeding .
+
+Patient: Present . Doctor , are you and your husband related by blood ?
+
+Patient: Yes .
+
+Doctor: And ? The amenorrhea .
+
+Patient: Present type . Primary doctor . Hello , miss . Varma . When did you start your periods ? Patient at 18 . Doctor , when was your last period ? Patient ? June 20th , 2025 . Doctor , are your periods regular patient ? Regular doctor . Any pain during your periods ?
+
+Patient: Moderate pain .
+
+Doctor: Any medication to bring on your period .
+
+Patient: Yes , I used alone five milligrams .
+
+Doctor: How long is your cycle ? Patient 38 days .
+
+Doctor: How many days do you bleed ? Patient eight days . Doctor , how is your flow ?
+
+Patient: Normal .
+
+Doctor: Any bowel changes ?
+
+Patient: No .
+
+Doctor: Any internal menstrual bleeding .
+
+Patient: Absent .
+
+Doctor: Are you and your husband related by blood ?
+
+Patient: Yes , doctor . Any amenorrhea ?
+
+Patient: Present . Type primary doctor . Hello , Miss Nair . When did you start your periods ? Patient at 17 . Doctor , when was your last period ? Patient ? June 9th , 2025 . Doctor , are your periods regular ?
+
+Patient: Irregularly irregular .
+
+Doctor: Any pain during your periods ?
+
+Patient: Mild pain .
+
+Doctor: Any medication to bring on your period .
+
+Patient: Yes . I used Libyan in J 25 . Doctor , how long is your cycle ? Patient 42 days .
+
+Doctor: How many days do you bleed ? Patient seven days . Doctor , how is your flow ?
+
+Patient: Moderate .
+
+Doctor: Any bowel changes ?
+
+Patient: Always .
+
+Doctor: Any inter menstrual bleeding .
+
+Patient: Absent . Doctor , are you and your husband related by blood ?
+
+Patient: No .
+
+Doctor: Any amenorrhea ?
+
+Patient: Present . Type . Primary .
+
